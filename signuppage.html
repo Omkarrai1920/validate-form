@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <h3>Register Here!</h3>
+        <table align="center">
+        <form action="" method="post" onsubmit="return validate()">
+            <tr>
+                <td>
+                    <label for="fname">First Name</label>
+                </td>
+                <td><input type="text" name="fname" id="fname">
+                <span class="error" id="fnameerror"></span></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="lname">Last Name</label>
+                </td>
+                <td><input type="text" name="lname" id="lname">
+                <span class="error" id="lnameerror"></span></td></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="email">Email</label>
+                </td>
+                <td> <input type="email" name="email" id="email">
+                <span class="error" id="emailerror"></span></td></td>
+            </tr>
+            <tr>
+                <td><label for="pass">Password</label></td>
+                <td><input type="password" name="pass" id="pass">
+                 <span class="error" id="passerror"></span></td>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender">Gender</label>
+                <td><input type="radio" name="gen" id="gen">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gen" id="gen">
+                    <label for="Female">Female</label>
+                    <span class="error" id="gendererror"></span></td>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="skill">Skills</label></td>
+                <td>
+                    <input type="checkbox" name="skill" id="java">
+                    <label for="skill">Java</label>
+                    <input type="checkbox" name="skill" id="c++">
+                    <label for="skill">C++</label>
+                    <input type="checkbox" name="skill" id="python">
+                    <label for="skill">Python</label>
+                    <span class="error" id="skillerror"></span></td>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="city">City</label>
+                </td>
+                <td>
+                    <select name="city" id="city">
+                    <option value="Select City">Select city</option>
+                        <option value="pune">Pune</option>
+                        <option value="mumbai">Mumbai</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="dhanbad">Dhanbad</option>
+                        <span class="error" id="cityerror"></span></td>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input class="btn" type="submit" value="Signup"></td>
+            </tr>
+        </form>
+    </table>
+    <script src="script1.js"></script>
+</body>
+
+</html>
