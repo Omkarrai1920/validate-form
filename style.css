@@ -1,0 +1,23 @@
+
+body{
+    background-color: cyan;
+}
+h3{
+    text-align: center;
+    font-size: 2rem;
+}
+table{
+    background-color: powderblue;
+    border: 5px solid black;
+    padding: 20px;
+    width: 500px;
+}
+label{
+    font-weight: bold;
+}
+.btn:hover{
+  cursor: pointer;
+}
+.error{
+    color: red;
+}
